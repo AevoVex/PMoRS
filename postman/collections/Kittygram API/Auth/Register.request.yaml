@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/api/users/"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "username": "{{username}}",
+      "password": "{{password}}"
+    }
+order: 1000

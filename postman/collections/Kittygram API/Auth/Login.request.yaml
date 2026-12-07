@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{baseUrl}}/api/token/login/"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "username": "{{username}}",
+      "password": "{{password}}"
+    }
+scripts:
+  - type: afterResponse
+    code: if (pm.response.code === 200) pm.collectionVariables.set('token', pm.response.json().auth_token);
+    language: text/javascript
+order: 2000

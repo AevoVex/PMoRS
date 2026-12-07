@@ -1,0 +1,9 @@
+$kind: collection
+description: Короткая ручная коллекция для проверки основного API.
+variables:
+  baseUrl: http://89.125.39.139/
+  username: kitty_tester
+  password: Kittygram-Test-2026!
+  token: ""
+  catId: ""
+  achievementId: ""

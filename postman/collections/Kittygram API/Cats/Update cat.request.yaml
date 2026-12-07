@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{baseUrl}}/api/cats/{{catId}}/"
+method: PATCH
+headers:
+  Authorization: Token {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: '{ "name": "Мурзик" }'
+order: 4000

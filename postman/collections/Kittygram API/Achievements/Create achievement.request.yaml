@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{baseUrl}}/api/achievements/"
+method: POST
+headers:
+  Authorization: Token {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: '{ "achievement_name": "Поймал игрушку" }'
+scripts:
+  - type: afterResponse
+    code: if (pm.response.code === 201) pm.collectionVariables.set('achievementId', pm.response.json().id);
+    language: text/javascript
+order: 2000

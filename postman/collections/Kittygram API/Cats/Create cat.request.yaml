@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/api/cats/"
+method: POST
+headers:
+  Authorization: Token {{token}}
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "name": "Барсик",
+      "color": "#FFFFFF",
+      "birth_year": 2024
+    }
+scripts:
+  - type: afterResponse
+    code: if (pm.response.code === 201) pm.collectionVariables.set('catId', pm.response.json().id);
+    language: text/javascript
+order: 2000
