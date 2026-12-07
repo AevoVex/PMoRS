@@ -4,7 +4,7 @@
 
 - DRF/ — Django REST API: Yatube и учебный Kittygram.
 - kittygram/ — приложение Kittygram: Django API, React и Nginx в Docker.
-- kittybot/ — Telegram-бот.
+- kittybot/ — Telegram-бот [@PMonRS_bot](https://t.me/PMonRS_bot).
 - client_api/ — клиент для Telegram API.
 - postman/ — коллекции запросов для Kittygram и Yatube.
 
@@ -21,5 +21,7 @@
 | Документация Kittygram | [Swagger UI](http://89.125.39.139/api/docs/) · [ReDoc](http://89.125.39.139/api/redoc/) · [OpenAPI](http://89.125.39.139/api/schema/) |
 
 | Yatube | [Корень API](http://89.125.39.139:8000/api/v1/) · [Публикации](http://89.125.39.139:8000/api/v1/posts/) · [Админка](http://89.125.39.139:8000/admin/) |
+| Документация Yatube | [Swagger UI](http://89.125.39.139:8000/swagger/) · [ReDoc](http://89.125.39.139:8000/redoc/) · [OpenAPI](http://89.125.39.139:8000/schema/) |
+
 
 Корни API Kittygram, Kittygram Plus и Yatube требуют авторизации. Документация обоих Kittygram, публикации и группы Yatube доступны без входа.
